@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">RossellForge — Developer tools for reliable AI-agent workflows</title>
+  <desc id="description">RossellForge's dark navy and cyan visual identity, with its geometric monogram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#112735"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#38bdf8" stroke-opacity=".065"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="338" rx="26" fill="url(#bg)" stroke="#294658" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="338" rx="26" fill="url(#grid)"/>
+  <path d="M0 320H1200" stroke="#213e4e" stroke-width="1"/>
+  <path d="M0 320H325" stroke="url(#accent)" stroke-width="4"/>
+  <g transform="translate(48 48) scale(.47)">
+    <rect width="512" height="512" rx="96" fill="#0b1220"/>
+    <path d="M256 54 428 151v210L256 458 84 361V151Z" fill="#112735" stroke="#38bdf8" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M174 160h101c47 0 75 29 75 65s-28 65-75 65h-101v-130m0 130v74m90-74 86 74" fill="none" stroke="#f1f5f9" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M112 182v-14l144-81 144 81v14" fill="none" stroke="#5eead4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g font-family="Inter,DejaVu Sans,Arial,sans-serif">
+    <text x="322" y="81" font-size="18" letter-spacing="3.0" fill="#5eead4" font-weight="600">OPEN SOURCE · DEVELOPER TOOLS</text>
+    <text x="319" y="167" font-size="68" letter-spacing="-2" fill="#f1f5f9" font-weight="700">RossellForge</text>
+    <text x="322" y="217" font-size="29" fill="#b9d1df" font-weight="400">Build smarter. Configure safer.</text>
+    <g font-size="17" font-weight="600">
+      <rect x="322" y="252" width="146" height="38" rx="9" fill="#122d3d" stroke="#2b5b70"/>
+      <text x="395" y="276" fill="#7dd3fc" text-anchor="middle">LOCAL-FIRST</text>
+      <rect x="480" y="252" width="156" height="38" rx="9" fill="#122d3d" stroke="#2b5b70"/>
+      <text x="558" y="276" fill="#7dd3fc" text-anchor="middle">MCP TOOLING</text>
+      <rect x="648" y="252" width="160" height="38" rx="9" fill="#122d3d" stroke="#2b5b70"/>
+      <text x="728" y="276" fill="#5eead4" text-anchor="middle">VERIFIED WORK</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#38bdf8" stroke-opacity=".14" stroke-width="2">
+    <path d="M1040 0l160 160M1098 0l102 102M979 0l221 221M1200 231l-109 109M1200 284l-56 56"/>
+  </g>
+</svg>

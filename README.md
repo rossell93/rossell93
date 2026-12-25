@@ -1,49 +1,56 @@
 <div align="center">
 
-<img src="assets/rossellforge.svg" width="128" alt="RossellForge monogram">
+<img src="assets/rossellforge-header.svg" alt="RossellForge — Open-source developer tools. Build smarter. Configure safer." width="100%">
 
-# RossellForge
-
-**Open-source tools for AI-powered development.**
-
-[ConfigWard](https://github.com/rossell93/configward) · [Interactive playground](https://rossell93.github.io/configward/) · [Latest releases](https://github.com/rossell93/configward/releases) · [PyPI](https://pypi.org/project/rossellforge-configward/)
+[**ConfigWard**](https://github.com/rossell93/configward) · [**Try the playground**](https://rossell93.github.io/configward/) · [**Documentation**](https://github.com/rossell93/configward/blob/main/docs/README.md) · [**Releases**](https://github.com/rossell93/configward/releases)
 
 </div>
 
-I build practical tools for AI coding agents, developer automation and safer configuration workflows. My focus is on making everyday development easier, more reliable and accessible.
+## Hi, I'm RossellForge
 
-## Featured project
+I build practical, local-first developer tools for AI coding agents, MCP configuration and reproducible workflows. I care about tools that explain what they checked, keep private data local, and make changes only when you choose to apply them.
 
-### [ConfigWard](https://github.com/rossell93/configward)
+## Featured project · ConfigWard
 
-A local-first, read-only linter for agent instructions, skill headers and selected MCP configurations.
+**A local-first toolkit for reviewing AI coding-agent configuration and MCP settings.**
 
-- Python 3.11+, no runtime dependencies.
-- Checks selected JSON and TOML formats; exports JSON and SARIF.
-- Automated tests across Windows, Linux and macOS.
-- MIT license; currently experimental.
+[![Latest published package](https://img.shields.io/pypi/v/rossellforge-configward?label=PyPI&color=0e7490)](https://pypi.org/project/rossellforge-configward/)
+[![Tests](https://github.com/rossell93/configward/actions/workflows/tests.yml/badge.svg)](https://github.com/rossell93/configward/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0e7490)](https://github.com/rossell93/configward/blob/main/LICENSE)
 
-[![PyPI](https://img.shields.io/pypi/v/rossellforge-configward)](https://pypi.org/project/rossellforge-configward/) [![Tests](https://github.com/rossell93/configward/actions/workflows/tests.yml/badge.svg)](https://github.com/rossell93/configward/actions/workflows/tests.yml) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/rossell93/configward/blob/main/LICENSE)
+| Capability | What it helps you do |
+| :-- | :-- |
+| **Inspect** | Find syntax, structure and selected configuration-risk indicators in supported files. |
+| **Compare** | Detect differences between supported agent configurations. |
+| **Preview** | Review proposed migrations before applying any separately approved changes. |
+| **Verify** | Use automated checks, recorded evidence and reproducible synthetic examples. |
 
-## Quick start
+**Try the published CLI**
 
 ```bash
 python -m pip install rossellforge-configward
 configward --help
 ```
 
-## What I am exploring
+Prefer a quick look? [Try the browser playground](https://rossell93.github.io/configward/#playground) using synthetic data, or [explore the example configurations](https://github.com/rossell93/configward/tree/main/examples).
 
-- Developer utilities for configuration validation, documentation and automation.
-- Interoperable agent workflows and open standards.
-- Reliable, reproducible tests and approachable open-source documentation.
+ConfigWard is early alpha, with experimental components. A clean report is not a security certification or proof of full client compatibility. Read the [security boundaries](https://github.com/rossell93/configward/blob/main/SECURITY.md) before use.
 
-## Principles
+## What I'm working on
 
-Local-first tools, privacy-conscious workflows, transparent design and welcoming contributions.
+- Reliable configuration checks and local-first tooling.
+- Portable workflows for coding agents and MCP.
+- Reproducible tests, transparent evaluation and clear handoffs.
 
-## Contribute
+## Open source, with receipts
 
-Try ConfigWard on a synthetic configuration, report reproducible bugs or suggest an improvement via [GitHub Issues](https://github.com/rossell93/configward/issues). Please never share real credentials or private configuration in an issue.
+- [Changelog](https://github.com/rossell93/configward/blob/main/CHANGELOG.md) · Follow what actually changed.
+- [Evaluation documentation](https://github.com/rossell93/configward/blob/main/docs/README.md#project-and-evaluation) · Understand the methods and limits.
+- [Contributing](https://github.com/rossell93/configward/blob/main/CONTRIBUTING.md) · Make a reproducible contribution.
+- [Feedback and issues](https://github.com/rossell93/configward/issues) · Share synthetic, redacted examples, never credentials.
 
-*Build smarter. Configure safer.*
+<div align="center">
+
+**Build smarter. Configure safer.**
+
+</div>
