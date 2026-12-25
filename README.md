@@ -2,7 +2,7 @@
 
 <img src="assets/rossellforge-header.svg" alt="RossellForge — Open-source developer tools. Build smarter. Configure safer." width="100%">
 
-[**ConfigWard**](https://github.com/rossell93/configward) · [**Try the playground**](https://rossell93.github.io/configward/) · [**Documentation**](https://github.com/rossell93/configward/blob/main/docs/README.md) · [**Releases**](https://github.com/rossell93/configward/releases)
+[**ConfigWard**](https://github.com/rossell93/configward) · [**Try the playground**](https://rossell93.github.io/configward/) · [**Documentation**](https://github.com/rossell93/configward/blob/main/docs/README.md) · [**Releases**](https://github.com/rossell93/configward/releases) · [**Support my work**](https://www.paypal.me/RossellForge)
 
 </div>
 
@@ -48,6 +48,10 @@ ConfigWard is early alpha, with experimental components. A clean report is not a
 - [Evaluation documentation](https://github.com/rossell93/configward/blob/main/docs/README.md#project-and-evaluation) · Understand the methods and limits.
 - [Contributing](https://github.com/rossell93/configward/blob/main/CONTRIBUTING.md) · Make a reproducible contribution.
 - [Feedback and issues](https://github.com/rossell93/configward/issues) · Share synthetic, redacted examples, never credentials.
+
+## Support open-source development
+
+If ConfigWard or my other tools are useful to you, you can voluntarily [support RossellForge via PayPal](https://www.paypal.me/RossellForge). Your support is optional and helps me keep improving the project.
 
 <div align="center">
 
